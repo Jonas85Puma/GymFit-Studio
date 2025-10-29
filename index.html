@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFit Studio - Transforma Tu Cuerpo, Transforma Tu Vida</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2>GymFit <span>Studio</span></h2>
+            </div>
+            <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="main-nav">
+                <a href="#home">Inicio</a>
+                <a href="#programs">Programas</a>
+                <a href="#trainers">Entrenadores</a>
+                <a href="#membership">Membresías</a>
+                <a href="#contact">Contacto</a>
+                <a href="#" class="btn-join">Únete Ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-video">
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>ENTRENA COMO UN <span class="accent">CAMPEÓN</span></h1>
+                <p>Descubre tu potencial máximo con entrenamientos personalizados, equipos de última generación y los mejores entrenadores de la ciudad.</p>
+                <div class="hero-buttons">
+                    <a href="#membership" class="btn-primary">
+                        <i class="fas fa-play"></i>
+                        Comenzar Ahora
+                    </a>
+                    <a href="#programs" class="btn-secondary">
+                        <i class="fas fa-dumbbell"></i>
+                        Ver Programas
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Miembros Activos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Entrenadores Expertos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="floating-icons">
+            <div class="icon-float"><i class="fas fa-dumbbell"></i></div>
+            <div class="icon-float"><i class="fas fa-heart-pulse"></i></div>
+            <div class="icon-float"><i class="fas fa-trophy"></i></div>
+            <div class="icon-float"><i class="fas fa-fire"></i></div>
+            <div class="icon-float"><i class="fas fa-medal"></i></div>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">PROGRAMAS DE ENTRENAMIENTO</span>
+                <h2>Encuentra Tu <span class="accent">Programa Ideal</span></h2>
+                <p>Desde principiantes hasta atletas profesionales, tenemos el programa perfecto para ti</p>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="program-card featured">
+                    <div class="program-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>CrossFit Intensivo</h3>
+                    <p>Entrenamientos de alta intensidad que combinan fuerza, resistencia y agilidad para resultados máximos.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 45 min</span>
+                        <span><i class="fas fa-users"></i> Max 12</span>
+                        <span><i class="fas fa-chart-line"></i> Avanzado</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fuerza & Potencia</h3>
+                    <p>Desarrolla músculo y fuerza con rutinas estructuradas de levantamiento de pesas y ejercicios funcionales.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 60 min</span>
+                        <span><i class="fas fa-users"></i> Max 8</span>
+                        <span><i class="fas fa-chart-line"></i> Intermedio</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Cardio & Resistencia</h3>
+                    <p>Mejora tu sistema cardiovascular y resistencia con entrenamientos dinámicos y energizantes.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 45 min</span>
+                        <span><i class="fas fa-users"></i> Max 15</span>
+                        <span><i class="fas fa-chart-line"></i> Todos los niveles</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Yoga & Flexibilidad</h3>
+                    <p>Encuentra balance y armonía mientras mejoras flexibilidad, fuerza y bienestar mental.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 60 min</span>
+                        <span><i class="fas fa-users"></i> Max 20</span>
+                        <span><i class="fas fa-chart-line"></i> Principiante</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-boxing-glove"></i>
+                    </div>
+                    <h3>Boxing & MMA</h3>
+                    <p>Entrena como un luchador profesional con técnicas de boxeo, kickboxing y artes marciales mixtas.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 50 min</span>
+                        <span><i class="fas fa-users"></i> Max 10</span>
+                        <span><i class="fas fa-chart-line"></i> Intermedio</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Entrenamiento Personal</h3>
+                    <p>Sesiones individualizadas con entrenadores certificados para alcanzar tus objetivos específicos.</p>
+                    <div class="program-details">
+                        <span><i class="fas fa-clock"></i> 60 min</span>
+                        <span><i class="fas fa-users"></i> 1 a 1</span>
+                        <span><i class="fas fa-chart-line"></i> Personalizado</span>
+                    </div>
+                    <a href="#" class="btn-program">Más Info</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers -->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">NUESTRO EQUIPO</span>
+                <h2>Conoce a Nuestros <span class="accent">Entrenadores</span></h2>
+                <p>Profesionales certificados y apasionados por ayudarte a alcanzar tus metas</p>
+            </div>
+            
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Carlos Mendoza</h3>
+                        <span class="specialty">CrossFit Master Trainer</span>
+                        <p>Especialista en CrossFit con más de 8 años de experiencia. Campeón regional de CrossFit Games 2019-2021.</p>
+                        <div class="certifications">
+                            <span>CrossFit L2</span>
+                            <span>Nutrición</span>
+                            <span>Powerlifting</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Ana García</h3>
+                        <span class="specialty">Yoga & Pilates Instructor</span>
+                        <p>Instructora certificada en Hatha y Vinyasa Yoga. Especialista en rehabilitación y bienestar integral.</p>
+                        <div class="certifications">
+                            <span>RYT 500</span>
+                            <span>Pilates</span>
+                            <span>Meditación</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Miguel Torres</h3>
+                        <span class="specialty">Boxing & MMA Coach</span>
+                        <p>Ex-boxeador profesional y entrenador de MMA. Especialista en técnicas de combate y defensa personal.</p>
+                        <div class="certifications">
+                            <span>Boxing Pro</span>
+                            <span>MMA</span>
+                            <span>Kickboxing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership -->
+    <section class="membership" id="membership">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">PLANES DE MEMBRESÍA</span>
+                <h2>Elige Tu <span class="accent">Plan Perfecto</span></h2>
+                <p>Flexibilidad y opciones para todos los estilos de vida y presupuestos</p>
+            </div>
+            
+            <div class="membership-grid">
+                <div class="membership-card">
+                    <div class="plan-header">
+                        <h3>Básico</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Acceso al área de cardio</li>
+                        <li><i class="fas fa-check"></i> Uso de pesas libres</li>
+                        <li><i class="fas fa-check"></i> Vestuarios y casilleros</li>
+                        <li><i class="fas fa-check"></i> App móvil</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Clases grupales</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Entrenamiento personal</li>
+                    </ul>
+                    <a href="#" class="btn-membership">Elegir Plan</a>
+                </div>
+                
+                <div class="membership-card popular">
+                    <div class="popular-badge">Más Popular</div>
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">59</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Todo lo del plan Básico</li>
+                        <li><i class="fas fa-check"></i> Clases grupales ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Acceso a área funcional</li>
+                        <li><i class="fas fa-check"></i> Nutrición básica</li>
+                        <li><i class="fas fa-check"></i> Guest passes (2/mes)</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Entrenamiento personal</li>
+                    </ul>
+                    <a href="#" class="btn-membership">Elegir Plan</a>
+                </div>
+                
+                <div class="membership-card">
+                    <div class="plan-header">
+                        <h3>Elite</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Todo lo del plan Premium</li>
+                        <li><i class="fas fa-check"></i> 4 sesiones personales/mes</li>
+                        <li><i class="fas fa-check"></i> Plan nutricional completo</li>
+                        <li><i class="fas fa-check"></i> Acceso VIP 24/7</li>
+                        <li><i class="fas fa-check"></i> Guest passes ilimitados</li>
+                        <li><i class="fas fa-check"></i> Análisis corporal mensual</li>
+                    </ul>
+                    <a href="#" class="btn-membership">Elegir Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformations Gallery -->
+    <section class="transformations" id="transformations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">HISTORIAS DE ÉXITO</span>
+                <h2> <span class="accent"> Transformaciones Reales</span></h2>
+                <p>Resultados comprobados de nuestros miembros comprometidos</p>
+            </div>
+            
+            <div class="transformations-grid">
+                <div class="transformation-card">
+                    <div class="transformation-images">
+                        <div class="before-after">
+                            <div class="image-side before">
+                                <span class="label">Antes</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="image-side after">
+                                <span class="label">Después</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transformation-info">
+                        <h3>María González</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="number">-15kg</span>
+                                <span class="label">Peso perdido</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">6 meses</span>
+                                <span class="label">Duración</span>
+                            </div>
+                        </div>
+                        <p>"GymFit cambió mi vida. El apoyo del equipo y las clases variadas me mantuvieron motivada cada día."</p>
+                    </div>
+                </div>
+                
+                <div class="transformation-card">
+                    <div class="transformation-images">
+                        <div class="before-after">
+                            <div class="image-side before">
+                                <span class="label">Antes</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="image-side after">
+                                <span class="label">Después</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transformation-info">
+                        <h3>Carlos Ruiz</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="number">+8kg</span>
+                                <span class="label">Músculo ganado</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">4 meses</span>
+                                <span class="label">Duración</span>
+                            </div>
+                        </div>
+                        <p>"Con el programa de fuerza y la guía nutricional, logré el físico que siempre quise. ¡100% recomendado!"</p>
+                    </div>
+                </div>
+                
+                <div class="transformation-card">
+                    <div class="transformation-images">
+                        <div class="before-after">
+                            <div class="image-side before">
+                                <span class="label">Antes</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="image-side after">
+                                <span class="label">Después</span>
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transformation-info">
+                        <h3>Ana Morales</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="number">-20kg</span>
+                                <span class="label">Peso perdido</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">8 meses</span>
+                                <span class="label">Duración</span>
+                            </div>
+                        </div>
+                        <p>"Las clases de CrossFit me desafiaron a superarme. Los resultados hablan por sí solos."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedule -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">HORARIOS</span>
+                <h2>Clases de la <span class="accent">Semana</span></h2>
+                <p>Encuentra la clase perfecta para tu rutina diaria</p>
+            </div>
+            
+            <div class="schedule-wrapper">
+                <div class="schedule-tabs">
+                    <button class="schedule-tab active" data-day="lunes">Lunes</button>
+                    <button class="schedule-tab" data-day="martes">Martes</button>
+                    <button class="schedule-tab" data-day="miercoles">Miércoles</button>
+                    <button class="schedule-tab" data-day="jueves">Jueves</button>
+                    <button class="schedule-tab" data-day="viernes">Viernes</button>
+                    <button class="schedule-tab" data-day="sabado">Sábado</button>
+                    <button class="schedule-tab" data-day="domingo">Domingo</button>
+                </div>
+                
+                <div class="schedule-content">
+                    <div class="schedule-day active" id="lunes">
+                        <div class="class-item">
+                            <div class="time">6:00 AM - 7:00 AM</div>
+                            <div class="class-details">
+                                <h4>Yoga Matutino</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">7:30 AM - 8:30 AM</div>
+                            <div class="class-details">
+                                <h4>CrossFit Intensivo</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">12:00 PM - 1:00 PM</div>
+                            <div class="class-details">
+                                <h4>Cardio & Resistencia</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">6:00 PM - 7:00 PM</div>
+                            <div class="class-details">
+                                <h4>Boxing Fundamentals</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">7:30 PM - 8:30 PM</div>
+                            <div class="class-details">
+                                <h4>Yoga Nocturno</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="martes">
+                        <div class="class-item">
+                            <div class="time">6:00 AM - 7:00 AM</div>
+                            <div class="class-details">
+                                <h4>Fuerza & Potencia</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">10:00 AM - 11:00 AM</div>
+                            <div class="class-details">
+                                <h4>Pilates Reformer</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">5:00 PM - 6:00 PM</div>
+                            <div class="class-details">
+                                <h4>MMA Training</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">7:00 PM - 8:00 PM</div>
+                            <div class="class-details">
+                                <h4>CrossFit Intensivo</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="miercoles">
+                        <div class="class-item">
+                            <div class="time">6:00 AM - 7:00 AM</div>
+                            <div class="class-details">
+                                <h4>Yoga Matutino</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">12:00 PM - 1:00 PM</div>
+                            <div class="class-details">
+                                <h4>Cardio & Resistencia</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">6:00 PM - 7:00 PM</div>
+                            <div class="class-details">
+                                <h4>Kickboxing</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="jueves">
+                        <div class="class-item">
+                            <div class="time">7:00 AM - 8:00 AM</div>
+                            <div class="class-details">
+                                <h4>Fuerza & Potencia</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">10:00 AM - 11:00 AM</div>
+                            <div class="class-details">
+                                <h4>Yoga Flow</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">7:00 PM - 8:00 PM</div>
+                            <div class="class-details">
+                                <h4>Boxing Pro</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="viernes">
+                        <div class="class-item">
+                            <div class="time">6:00 AM - 7:00 AM</div>
+                            <div class="class-details">
+                                <h4>CrossFit Intensivo</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">12:00 PM - 1:00 PM</div>
+                            <div class="class-details">
+                                <h4>Cardio Party</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">6:00 PM - 7:00 PM</div>
+                            <div class="class-details">
+                                <h4>MMA Sparring</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="sabado">
+                        <div class="class-item">
+                            <div class="time">8:00 AM - 9:00 AM</div>
+                            <div class="class-details">
+                                <h4>Yoga & Meditación</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">10:00 AM - 11:30 AM</div>
+                            <div class="class-details">
+                                <h4>CrossFit Especial</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty advanced">Avanzado</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">12:00 PM - 1:00 PM</div>
+                            <div class="class-details">
+                                <h4>Boxing Técnico</h4>
+                                <p><i class="fas fa-user"></i> Miguel Torres</p>
+                            </div>
+                            <span class="difficulty intermediate">Intermedio</span>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day" id="domingo">
+                        <div class="class-item">
+                            <div class="time">9:00 AM - 10:00 AM</div>
+                            <div class="class-details">
+                                <h4>Yoga Restaurativo</h4>
+                                <p><i class="fas fa-user"></i> Ana García</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                        <div class="class-item">
+                            <div class="time">11:00 AM - 12:00 PM</div>
+                            <div class="class-details">
+                                <h4>Cardio Suave</h4>
+                                <p><i class="fas fa-user"></i> Carlos Mendoza</p>
+                            </div>
+                            <span class="difficulty beginner">Principiante</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">TESTIMONIOS</span>
+                <h2>Lo Que Dicen <span class="accent">Nuestros Miembros</span></h2>
+                <p>Experiencias reales de personas que transformaron sus vidas</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="member-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Laura Martínez</h4>
+                            <p>Miembro desde 2023</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"El mejor gimnasio en el que he estado. El ambiente es motivador, los entrenadores son profesionales y las instalaciones están siempre impecables. He logrado objetivos que creía imposibles."</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="member-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Roberto Sánchez</h4>
+                            <p>Miembro desde 2022</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Las clases de CrossFit con Carlos son increíbles. Cada sesión es un desafío nuevo y los resultados se ven rápidamente. La comunidad aquí es como una familia."</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="member-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Patricia Vega</h4>
+                            <p>Miembro desde 2024</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Como principiante estaba nerviosa, pero todos me hicieron sentir bienvenida desde el primer día. Las clases de yoga con Ana son perfectas para empezar."</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="member-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4>Diego Ramírez</h4>
+                            <p>Miembro desde 2023</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"El entrenamiento de boxing con Miguel ha mejorado no solo mi condición física, sino también mi confianza. Excelente relación calidad-precio."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Visítanos y <span class="accent">Comienza Hoy</span></h2>
+                    <p>Estamos ubicados en el corazón de la ciudad con las mejores instalaciones y equipos de última generación.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Av. Fitness Center 123<br>Ciudad Deportiva, CD 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horarios</h4>
+                                <p>Lun - Vie: 5:00 AM - 11:00 PM<br>Sáb - Dom: 6:00 AM - 10:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@gymfitstudio.com<br>support@gymfitstudio.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Reserva tu Clase de Prueba Gratis</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre Completo" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono" required>
+                            <select required>
+                                <option value="">Programa de Interés</option>
+                                <option value="crossfit">CrossFit Intensivo</option>
+                                <option value="strength">Fuerza & Potencia</option>
+                                <option value="cardio">Cardio & Resistencia</option>
+                                <option value="yoga">Yoga & Flexibilidad</option>
+                                <option value="boxing">Boxing & MMA</option>
+                                <option value="personal">Entrenamiento Personal</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Mensaje (opcional)" rows="4"></textarea>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Reservar Clase Gratis
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>GymFit <span>Studio</span></h3>
+                    <p>Transformando vidas a través del fitness y el bienestar integral desde 2014.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="#programs">Programas</a>
+                    <a href="#trainers">Entrenadores</a>
+                    <a href="#membership">Membresías</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+                
+                <div class="footer-programs">
+                    <h4>Programas</h4>
+                    <a href="#">CrossFit</a>
+                    <a href="#">Fuerza & Potencia</a>
+                    <a href="#">Cardio</a>
+                    <a href="#">Yoga</a>
+                    <a href="#">Boxing</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Fitness Center 123</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@gymfitstudio.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GymFit Studio. Todos los derechos reservados. | Hecho con 💪 para tu transformación</p>
+                <p class="footer-credits">WebCreacion by Jonathan Puma Quispe</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
